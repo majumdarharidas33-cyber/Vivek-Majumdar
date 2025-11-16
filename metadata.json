@@ -1,0 +1,8 @@
+{
+  "name": "Gemini AI Studio",
+  "description": "A comprehensive showcase of Gemini API capabilities, including text, image, video, and audio modalities. Engage in intelligent chat, generate and edit media, and experience real-time voice conversations.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
